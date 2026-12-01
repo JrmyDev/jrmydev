@@ -24,7 +24,7 @@ I'm a seasoned entrepreneur and full-stack developer based in Lyon, France. As a
 **Lesburgersdejo by Sebastien Chabal & Joannes Richard** → [lesburgersdejo](https://lesburgersdejo.com)  
 *Digital solutions for modern workplace challenges*
 
-**Techvisor** → [techvisor.fr](https://techvisor.fr)  
+**Techvisor** → [techvisor.fr](https://www.techvisor.fr/fr)  
 *Tech consulting and advisory platform - helping businesses make smart technology decisions*
 
 
@@ -51,7 +51,7 @@ With **10 years of hands-on development experience** and multiple successful co-
 Always looking for passionate co-founders, innovative projects, and opportunities to solve complex challenges. Whether you need a founder or just want to discuss your next big idea - let's connect!
 
 ### 📬 Get In Touch
-- **Ventures** : [techvisor.fr](https://techvisor.fr)
+- **Ventures** : [techvisor.fr](https://www.techvisor.fr/fr)
 - **LinkedIn** : Open to connecting with fellow entrepreneurs
 - **Location** : Lyon, France 🇫🇷
 - **Coffee Chat** : Always up for discussing tech & business over coffee
